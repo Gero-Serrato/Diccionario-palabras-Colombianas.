@@ -1,0 +1,12 @@
+print("Hola bienvenido a el diccionario Colombiano")
+print("inserta la palabra que no entiendas")
+Palabras_diccionario = {
+    "Chimba": "Algo genial o bueno",
+    "Rumba": "Una fiesta",
+    "Sapo": "Alguien chismoso o delatador"
+}
+word = input("Escribe una palabra que no entiendas: ")
+if word in Palabras_diccionario.keys():
+    print(Palabras_diccionario[word])
+else:
+    print("no reconoci la palabra")
